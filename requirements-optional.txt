@@ -1,0 +1,12 @@
+# Optional dependencies for advanced features
+# Install these only if needed and if you don't have Windows path length issues
+
+# Model compression (requires long path support on Windows)
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# Additional utilities (optional)
+grad-cam>=1.4.6
+einops>=0.7.0
+transformers>=4.30.0
+
